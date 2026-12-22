@@ -1,0 +1,9 @@
+sources:
+  jaffle_csv:
+    type: csv
+    files:
+      titles: data/titles.csv
+      play_sessions: data/play_sessions.csv
+      transactions: data/transactions.csv
+
+published_to: "https://dbtcharts.com/pt0-02co1/jaffle-games-csv-pt0-co1/"
